@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "664973859682",
+    "firebase_url": "https://roti-bank-7abbc.firebaseio.com",
+    "project_id": "roti-bank-7abbc",
+    "storage_bucket": "roti-bank-7abbc.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:664973859682:android:8771d2a7c33dce8dcc6a3b",
+        "android_client_info": {
+          "package_name": "com.roti_bank"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "664973859682-r15ahm3ocbog3sis97ijb6e3h1gj2j2g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.roti_bank",
+            "certificate_hash": "7f5be7fbd51e8c170edc2b6c25d9624dfb76ffa4"
+          }
+        },
+        {
+          "client_id": "664973859682-asd1matno8rknicgif84eeokat3but1b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjApUwykDWKzhirVOv1daHr8K2VlSdnoM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "664973859682-asd1matno8rknicgif84eeokat3but1b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
